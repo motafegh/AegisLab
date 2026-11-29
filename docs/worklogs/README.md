@@ -79,6 +79,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-11-29 22:04 +03:30 | [Expanded R2.3 practical learning plan](2026-11-29-2204-expanded-cryptography-learning-plan.md) | adopted planning adjustment | seven focused increments, practical tool checkpoints and next handoff; learner gates open |
 | 2026-11-29 20:35 +03:30 | [R2.3 assessment and identity transfer](2026-11-29-2035-cryptography-assessment-and-identity.md) | learner assessment / AI demonstration | targeted cryptography repair, delayed recall, snapshot identity change; reassessment open |
 | 2026-11-27 21:09 +03:30 | [R2.3 cryptography foundations](2026-11-27-2109-cryptography-foundations.md) | completed AI demonstration (learner gate open) | disposable in-memory cryptography and negative cases, 55 tests |
 | 2026-11-27 20:56 +03:30 | [Host readiness and networking assessment](2026-11-27-2056-host-readiness-and-network-assessment.md) | read-only assessment | Hyper-V available, F: storage candidate, learner recall improved; deployment pending |

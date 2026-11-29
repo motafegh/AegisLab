@@ -71,6 +71,10 @@ AI-operated disposable in-memory cryptography exercise verified encoding/hash, a
 
 November 29 R2.3 assessment: correct TCP ESTAB vs unavailable authentication/login evidence and delayed sliding/fixed-bucket reasoning (earliest 150 A/B/C; 245 C/D; no fixed threshold). Correct signature rejection prediction and private-key custody, but hash/authenticity, signature key roles, agreement vs identity, distinct host/user roles and snapshot record identity need repair. AI demonstrated changed final fixture line changes first record/event IDs but not first raw hash; no personal execution. Targeted reassessment before R2.4; no practical promotion. [Assessment worklog](../worklogs/2026-11-29-2035-cryptography-assessment-and-identity.md).
 
+## Current next session — expanded R2.3 (November 29, later)
+
+Learner explicitly reports insufficient confidence in cryptographic concepts, context, use and practical operation even after targeted explanation. Owner approved expanding F3 into R2.3A–G in the [foundations rebuild](FOUNDATION-REBUILD.md#r23-expanded-practical-cryptography-sequence-owner-approved-2026-11-29). Start **R2.3A: data representation and bytes**, with a concrete disposable-file problem, byte inspection and learner prediction/action before further AI execution. Progress through hashes, symmetric encryption, asymmetric keys, signatures/trust, agreement and integration at demonstrated depth, then R2.4. Prior quiz remains a reusable transfer check, not the immediate next task. Preserve correct networking/window recall and private-key custody; do not claim cryptographic understanding or independent operation. All A–G, B/R1 personal, Hyper-V and other pending gates remain intact.
+
 ## Next learner-owned checkpoints
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
