@@ -1,6 +1,6 @@
 # AegisLab — Learning ledger
 
-**Updated:** 2026-11-27. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
+**Updated:** 2026-11-29. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
 **Evidence:** July guided records are historical only; active learning evidence begins at the November 22 return, including [November learning/experiment reconciliation](../worklogs/2026-11-24-1953-learning-reconciliation-and-stage-c2.md). Conversation-derived assessments are explicitly distinguished from retained runtime output and AI-executed work.
 
 ## How to use
@@ -68,6 +68,8 @@ R2.2 F2: AI demonstrated IP prefix membership, route lookup and next hop, loopba
 R2.2 assessment: correct subnet and next-hop reasoning, listener diagnosis, UDP/TCP distinction, unavailable authentication evidence, FD ownership, Sigma conversion boundary, and delayed sliding/fixed-window membership. Endpoint identity needs refinement; distinguish earlier qualifying windows from specified endpoint. Continue spaced recall through cryptography and SSH; personal operation and capture remain open. Windows host access restored; readiness evidence is infrastructure observation, not learner competence.
 
 R2.3 F3: AI-operated disposable data exercise verified Base64, SHA-256, AES-GCM, RSA-OAEP, Ed25519 and X25519/HKDF, including changed data/wrong key rejection. Source digest and declared provenance inspected. Learner assessment and personal execution pending; no promotion. [R2.3 worklog](../worklogs/2026-11-27-2109-cryptography-foundations.md). Revisit trust, signatures versus encryption, and identity vs key agreement in R2.4.
+
+November 29 R2.3 assessment: correct TCP ESTAB vs unavailable authentication/login evidence and delayed sliding/fixed-bucket reasoning (earliest 150 A/B/C; 245 C/D; no fixed threshold). Correct signature rejection prediction and private-key custody, but hash/authenticity, signature key roles, agreement vs identity, distinct host/user roles and snapshot record identity need repair. AI demonstrated changed final fixture line changes first record/event IDs but not first raw hash; no personal execution. Targeted reassessment before R2.4; no practical promotion. [Assessment worklog](../worklogs/2026-11-29-2035-cryptography-assessment-and-identity.md).
 
 ## Active recall and ownership queue
 

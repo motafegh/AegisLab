@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-11-27 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-11-29 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -66,6 +66,10 @@ Learner correctly explained subnet membership (/24 vs /16), next-hop ARP, missin
 ## R2.3 cryptography foundations (November 27)
 
 AI-operated disposable in-memory cryptography exercise verified encoding/hash, authenticated symmetric encryption, RSA-OAEP encryption, Ed25519 signature rejection cases and unauthenticated X25519/HKDF agreement; 55 existing tests passed. Source hash and declared provenance responsibilities inspected. Learner conceptual assessment and personal operation pending; R2.4 follows assessment. [R2.3 worklog](../worklogs/2026-11-27-2109-cryptography-foundations.md). No independent mastery claimed.
+
+## R2.3 assessment (November 29)
+
+November 29 R2.3 assessment: correct TCP ESTAB vs unavailable authentication/login evidence and delayed sliding/fixed-bucket reasoning (earliest 150 A/B/C; 245 C/D; no fixed threshold). Correct signature rejection prediction and private-key custody, but hash/authenticity, signature key roles, agreement vs identity, distinct host/user roles and snapshot record identity need repair. AI demonstrated changed final fixture line changes first record/event IDs but not first raw hash; no personal execution. Targeted reassessment before R2.4; no practical promotion. [Assessment worklog](../worklogs/2026-11-29-2035-cryptography-assessment-and-identity.md).
 
 ## Next learner-owned checkpoints
 
