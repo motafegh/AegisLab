@@ -75,6 +75,8 @@ November 29 later owner self-report: insufficient confidence in cryptography mec
 
 November 30 R2.3A: learner correctly reasoned 01000010/66/0x42/B, 5 vs 6 bytes and LF 0A, 3 code points/4 bytes in mixed UTF-8, and raw evidence preservation. Identified valid binary/incompatible UTF-8 and JSON Base64 purpose; clarified optional encoding, no confidentiality (not independently answered), and newline transformations. Exact encoding tables may be looked up; interpret results. AI-operated WSL observations verified; personal CLI practice not reported. Minimum conceptual progress allows B with targeted carryover, not mastery. [Worklog](../worklogs/2026-11-30-2018-data-representation-assessment.md).
 
+November 30 R2.3B guided practice: learner predicts fixed digest length and changed file mismatch; correctly recalls Base64 no confidentiality. Replacement-reference scenario not answered directly; collision prevention refined. Learner reports executing supplied sha256sum/xxd lab with correct OK/0, changed bytes and FAILED/1; guided operation credit only, not independent design or detector ownership. AI verified complementary trust/incremental/Git checks. Transfer assessment pending. [Worklog](../worklogs/2026-11-30-2102-hashing-guided-practice.md).
+
 ## Active recall and ownership queue
 
 - B practical closure when PC access permits: learner selects a copy of a fixture, predicts a changed case, modifies/runs it, traces output to source lines, deliberately diagnoses one invalid input or wrong rule assumption, and explains evidence limits. AI may review, not perform the learner's critical step.

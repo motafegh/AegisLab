@@ -79,6 +79,10 @@ Learner explicitly reports insufficient confidence in cryptographic concepts, co
 
 Correct numerical representation, LF change prediction, UTF-8 lengths and binary preservation rationale. Exact character values need not be memorized; use tools/references and interpret. Corrected variable-length UTF-8, invalid text vs valid binary, Base64 only where text transport needed, no confidentiality, and text newline normalization. Learner did not explicitly answer public disclosure safety or digest-change prediction. AI-run changed cases verified; no personal CLI operation reported. Advance to R2.3B with a brief protection/representation transfer check, integrate pending xxd/base64 personal practice, and retain later recall. [Worklog](../worklogs/2026-11-30-2018-data-representation-assessment.md).
 
+## R2.3B guided practice (November 30, later)
+
+Learner-reported guided sha256sum/xxd exercise succeeded with predicted original match and modified mismatch; fixed output length and delayed Base64 no-confidentiality recall correct. Replacement digest trust and collision prevention needed correction. AI demonstrated replacement manifest pass, incremental hashing and Git blob identity; learner transfer on these and AegisLab derived IDs pending. Personal base64 CLI and independent changed-case detector operation remain open. [Worklog](../worklogs/2026-11-30-2102-hashing-guided-practice.md).
+
 ## Next learner-owned checkpoints
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.

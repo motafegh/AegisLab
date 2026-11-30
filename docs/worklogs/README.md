@@ -79,6 +79,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-11-30 21:02 +03:30 | [R2.3B guided integrity practice](2026-11-30-2102-hashing-guided-practice.md) | learner-reported guided execution / AI demo | sha256sum success/failure, reference trust, incremental hashing and Git; transfer pending |
 | 2026-11-30 20:18 +03:30 | [R2.3A data representation and assessment](2026-11-30-2018-data-representation-assessment.md) | learner reasoning / AI demo | minimum representation reasoning; B next with targeted recall and personal operation pending |
 | 2026-11-29 22:04 +03:30 | [Expanded R2.3 practical learning plan](2026-11-29-2204-expanded-cryptography-learning-plan.md) | adopted planning adjustment | seven focused increments, practical tool checkpoints and next handoff; learner gates open |
 | 2026-11-29 20:35 +03:30 | [R2.3 assessment and identity transfer](2026-11-29-2035-cryptography-assessment-and-identity.md) | learner assessment / AI demonstration | targeted cryptography repair, delayed recall, snapshot identity change; reassessment open |
