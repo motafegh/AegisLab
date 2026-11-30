@@ -1,6 +1,6 @@
 # AegisLab — Learning ledger
 
-**Updated:** 2026-11-29. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
+**Updated:** 2026-11-30. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
 **Evidence:** July guided records are historical only; active learning evidence begins at the November 22 return, including [November learning/experiment reconciliation](../worklogs/2026-11-24-1953-learning-reconciliation-and-stage-c2.md). Conversation-derived assessments are explicitly distinguished from retained runtime output and AI-executed work.
 
 ## How to use
@@ -72,6 +72,8 @@ R2.3 F3: AI-operated disposable data exercise verified Base64, SHA-256, AES-GCM,
 November 29 R2.3 assessment: correct TCP ESTAB vs unavailable authentication/login evidence and delayed sliding/fixed-bucket reasoning (earliest 150 A/B/C; 245 C/D; no fixed threshold). Correct signature rejection prediction and private-key custody, but hash/authenticity, signature key roles, agreement vs identity, distinct host/user roles and snapshot record identity need repair. AI demonstrated changed final fixture line changes first record/event IDs but not first raw hash; no personal execution. Targeted reassessment before R2.4; no practical promotion. [Assessment worklog](../worklogs/2026-11-29-2035-cryptography-assessment-and-identity.md).
 
 November 29 later owner self-report: insufficient confidence in cryptography mechanisms, contexts, use and practical operation. Approved smaller first-principles R2.3A–G sequence in [foundations rebuild](FOUNDATION-REBUILD.md#r23-expanded-practical-cryptography-sequence-owner-approved-2026-11-29); all learner checkpoints pending, earlier AI experiments and assessment preserved. Start A bytes/representation; then B hashes and identity, C symmetric encryption, D asymmetric keys, E signatures/trust, F agreement, G integration. Record each actual prediction, changed-case diagnosis, tool action and help level as it occurs. Do not advance based on the earlier AI demonstration or repeat demonstrated TCP/window reasoning needlessly.
+
+November 30 R2.3A: learner correctly reasoned 01000010/66/0x42/B, 5 vs 6 bytes and LF 0A, 3 code points/4 bytes in mixed UTF-8, and raw evidence preservation. Identified valid binary/incompatible UTF-8 and JSON Base64 purpose; clarified optional encoding, no confidentiality (not independently answered), and newline transformations. Exact encoding tables may be looked up; interpret results. AI-operated WSL observations verified; personal CLI practice not reported. Minimum conceptual progress allows B with targeted carryover, not mastery. [Worklog](../worklogs/2026-11-30-2018-data-representation-assessment.md).
 
 ## Active recall and ownership queue
 

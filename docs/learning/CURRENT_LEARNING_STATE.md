@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-11-29 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-11-30 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -74,6 +74,10 @@ November 29 R2.3 assessment: correct TCP ESTAB vs unavailable authentication/log
 ## Current next session — expanded R2.3 (November 29, later)
 
 Learner explicitly reports insufficient confidence in cryptographic concepts, context, use and practical operation even after targeted explanation. Owner approved expanding F3 into R2.3A–G in the [foundations rebuild](FOUNDATION-REBUILD.md#r23-expanded-practical-cryptography-sequence-owner-approved-2026-11-29). Start **R2.3A: data representation and bytes**, with a concrete disposable-file problem, byte inspection and learner prediction/action before further AI execution. Progress through hashes, symmetric encryption, asymmetric keys, signatures/trust, agreement and integration at demonstrated depth, then R2.4. Prior quiz remains a reusable transfer check, not the immediate next task. Preserve correct networking/window recall and private-key custody; do not claim cryptographic understanding or independent operation. All A–G, B/R1 personal, Hyper-V and other pending gates remain intact.
+
+## R2.3A assessment (November 30) — R2.3B next
+
+Correct numerical representation, LF change prediction, UTF-8 lengths and binary preservation rationale. Exact character values need not be memorized; use tools/references and interpret. Corrected variable-length UTF-8, invalid text vs valid binary, Base64 only where text transport needed, no confidentiality, and text newline normalization. Learner did not explicitly answer public disclosure safety or digest-change prediction. AI-run changed cases verified; no personal CLI operation reported. Advance to R2.3B with a brief protection/representation transfer check, integrate pending xxd/base64 personal practice, and retain later recall. [Worklog](../worklogs/2026-11-30-2018-data-representation-assessment.md).
 
 ## Next learner-owned checkpoints
 
