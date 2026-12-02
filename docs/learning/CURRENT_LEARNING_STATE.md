@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-11-30 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-02 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -82,6 +82,10 @@ Correct numerical representation, LF change prediction, UTF-8 lengths and binary
 ## R2.3B guided practice (November 30, later)
 
 Learner-reported guided sha256sum/xxd exercise succeeded with predicted original match and modified mismatch; fixed output length and delayed Base64 no-confidentiality recall correct. Replacement digest trust and collision prevention needed correction. AI demonstrated replacement manifest pass, incremental hashing and Git blob identity; learner transfer on these and AegisLab derived IDs pending. Personal base64 CLI and independent changed-case detector operation remain open. [Worklog](../worklogs/2026-11-30-2102-hashing-guided-practice.md).
+
+## R2.3B transfer assessment (December 2)
+
+Correct fabricated log/digest trust boundary and incremental hash equality; memory benefit supplied in correction. Git blob filename misconception and no answer on snapshot ID dependency. AI verified same-content blob equality and changed last fixture line alters first record/event IDs but not its raw digest. Targeted short identity-dependency reassessment next, then R2.3C on minimum transfer; keep earlier demonstrated knowledge and practical gates. [Worklog](../worklogs/2026-12-02-2027-hashing-identity-transfer-assessment.md).
 
 ## Next learner-owned checkpoints
 
