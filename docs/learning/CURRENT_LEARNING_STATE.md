@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-02 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-03 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -86,6 +86,10 @@ Learner-reported guided sha256sum/xxd exercise succeeded with predicted original
 ## R2.3B transfer assessment (December 2)
 
 Correct fabricated log/digest trust boundary and incremental hash equality; memory benefit supplied in correction. Git blob filename misconception and no answer on snapshot ID dependency. AI verified same-content blob equality and changed last fixture line alters first record/event IDs but not its raw digest. Targeted short identity-dependency reassessment next, then R2.3C on minimum transfer; keep earlier demonstrated knowledge and practical gates. [Worklog](../worklogs/2026-12-02-2027-hashing-identity-transfer-assessment.md).
+
+## R2.3B closure (December 3) — R2.3C next
+
+Learner correctly distinguished rename/tree vs unchanged blob and unchanged file digest vs changed record ID when declared source ID changes. Raw line digest omitted, corrected; declared source identity is not attestation. Minimum hashing/identity reasoning and guided CLI depth sufficient to proceed. Continue spaced recall; independent detector operation and personal base64 CLI remain open. R2.3C symmetric encryption next, with disposable AES-GCM prediction, execution and rejection cases. [Worklog](../worklogs/2026-12-03-1635-hashing-checkpoint-and-encryption-handoff.md).
 
 ## Next learner-owned checkpoints
 

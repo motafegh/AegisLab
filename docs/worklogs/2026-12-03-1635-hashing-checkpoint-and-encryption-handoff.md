@@ -1,0 +1,7 @@
+# R2.3B — Targeted identity checkpoint and R2.3C handoff (December 3)
+
+Starting clean WSL main/origin/main at f9b272fc36a9a4c0623551145ddd3166239d95b6. Both remote devices reported online; WSL inspected, cryptography 41.0.7 available.
+
+Learner assessment (conversation-derived): Q1 correctly explained rename changes tree but not content blob. Q2 correctly explained same file digest and changed derived record ID when declared source ID changes. Raw record digest was omitted, then clarified as unchanged; declared source ID is not verified physical server identity. Event ID is expected to change through its record-ID dependency, barring collisions. Minimum identity-dependency reasoning demonstrated with targeted instruction; retain later changed-case recall. Prior hash/trust and incremental equality reasoning, Base64 security recall and guided sha256sum/xxd execution retained at actual depth. No new personal operation reported. Independent detector operation, personal base64 CLI and other practical gates remain open.
+
+Decision: close R2.3B at minimum conceptual/guided depth, not mastery; advance to R2.3C symmetric encryption, focusing on plaintext/ciphertext, secret key, secure randomness, AES-GCM nonce/tag, correct and failed decryption and key distribution. Begin with concrete local disposable-data prediction before learner operation. No new cryptographic experiment, product code, installation, deployment or regression run in this record.

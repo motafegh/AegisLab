@@ -1,6 +1,6 @@
 # AegisLab — Learning ledger
 
-**Updated:** 2026-12-02. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
+**Updated:** 2026-12-03. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
 **Evidence:** July guided records are historical only; active learning evidence begins at the November 22 return, including [November learning/experiment reconciliation](../worklogs/2026-11-24-1953-learning-reconciliation-and-stage-c2.md). Conversation-derived assessments are explicitly distinguished from retained runtime output and AI-executed work.
 
 ## How to use
@@ -78,6 +78,8 @@ November 30 R2.3A: learner correctly reasoned 01000010/66/0x42/B, 5 vs 6 bytes a
 November 30 R2.3B guided practice: learner predicts fixed digest length and changed file mismatch; correctly recalls Base64 no confidentiality. Replacement-reference scenario not answered directly; collision prevention refined. Learner reports executing supplied sha256sum/xxd lab with correct OK/0, changed bytes and FAILED/1; guided operation credit only, not independent design or detector ownership. AI verified complementary trust/incremental/Git checks. Transfer assessment pending. [Worklog](../worklogs/2026-11-30-2102-hashing-guided-practice.md).
 
 December 2 R2.3B transfer: correct fabricated log/digest verification limits and incremental equality, memory benefit not independently stated. Incorrect Git blob filename dependency; AegisLab derived ID reasoning not established. AI changed-case demonstrations repeated; targeted input-dependency repair and short reassessment before C, no new personal operation. [Worklog](../worklogs/2026-12-02-2027-hashing-identity-transfer-assessment.md).
+
+December 3 R2.3B targeted reassessment: correct Git blob/tree rename dependency and file digest vs record ID on declared source change. Raw line digest omitted and clarified; no actual server identity established by declaration. Minimum conceptual/guided depth met; R2.3C next; retain later transfer and independent practical gates. [Worklog](../worklogs/2026-12-03-1635-hashing-checkpoint-and-encryption-handoff.md).
 
 ## Active recall and ownership queue
 
