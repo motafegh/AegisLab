@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-03 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-04 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -90,6 +90,10 @@ Correct fabricated log/digest trust boundary and incremental hash equality; memo
 ## R2.3B closure (December 3) — R2.3C next
 
 Learner correctly distinguished rename/tree vs unchanged blob and unchanged file digest vs changed record ID when declared source ID changes. Raw line digest omitted, corrected; declared source identity is not attestation. Minimum hashing/identity reasoning and guided CLI depth sufficient to proceed. Continue spaced recall; independent detector operation and personal base64 CLI remain open. R2.3C symmetric encryption next, with disposable AES-GCM prediction, execution and rejection cases. [Worklog](../worklogs/2026-12-03-1635-hashing-checkpoint-and-encryption-handoff.md).
+
+## R2.3C guided assessment (December 4)
+
+Learner correctly distinguished recoverable encryption from hash and predicted correct-key success, wrong-key/modified-ciphertext rejection; nonce public vs secret key and no reuse correct. InvalidTag cause ambiguity requires transfer. AI verified distinct nonces, AAD and six negative cases, plus valid-envelope replay. No learner execution output supplied. Finish personal AES-GCM exercise and short transfer on AAD, failure evidence, replay and key distribution before D. [Worklog](../worklogs/2026-12-04-2108-symmetric-encryption-guided-assessment.md).
 
 ## Next learner-owned checkpoints
 
