@@ -95,6 +95,10 @@ Learner correctly distinguished rename/tree vs unchanged blob and unchanged file
 
 Learner correctly distinguished recoverable encryption from hash and predicted correct-key success, wrong-key/modified-ciphertext rejection; nonce public vs secret key and no reuse correct. InvalidTag cause ambiguity requires transfer. AI verified distinct nonces, AAD and six negative cases, plus valid-envelope replay. No learner execution output supplied. Finish personal AES-GCM exercise and short transfer on AAD, failure evidence, replay and key distribution before D. [Worklog](../worklogs/2026-12-04-2108-symmetric-encryption-guided-assessment.md).
 
+## R2.3C closure (December 4, later) — R2.3D next
+
+Learner-reported guided AES-GCM execution matches all expected positive, negative and replay outcomes. Correct AAD readability/integrity, failure ambiguity and investigation, replay/freshness and unprotected key distribution reasoning. Clarify modification detection vs prevention and unique source identity limits. Minimum conceptual/guided depth sufficient to proceed to R2.3D asymmetric cryptography; retain later recall and independent practical gates. [Worklog](../worklogs/2026-12-04-2128-symmetric-encryption-closure.md).
+
 ## Next learner-owned checkpoints
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.

@@ -83,6 +83,8 @@ December 3 R2.3B targeted reassessment: correct Git blob/tree rename dependency 
 
 December 4 R2.3C: correct conceptual predictions and nonce/key roles; hashing vs recoverable encryption recalled. InvalidTag causes only partially identified; teach and assess ambiguity, AAD, replay and shared-key problem. AI complementary in-memory checks verified, no personal output reported, no operation credit. [Worklog](../worklogs/2026-12-04-2108-symmetric-encryption-guided-assessment.md).
 
+December 4 R2.3C closure: learner reports running supplied AES-GCM exercise with all expected outputs (32-byte key, 21-byte encrypted output, distinct nonces/ciphertexts, original and replay success, wrong key/nonce/ciphertext/AAD rejection). Correct transfer reasoning on readable authenticated metadata, failure ambiguity, investigation, freshness and exposed shared key. Guided operation only; minimum checkpoint met, R2.3D next. Retain later recall and independent practical gates. [Worklog](../worklogs/2026-12-04-2128-symmetric-encryption-closure.md).
+
 ## Active recall and ownership queue
 
 - B practical closure when PC access permits: learner selects a copy of a fixture, predicts a changed case, modifies/runs it, traces output to source lines, deliberately diagnoses one invalid input or wrong rule assumption, and explains evidence limits. AI may review, not perform the learner's critical step.
