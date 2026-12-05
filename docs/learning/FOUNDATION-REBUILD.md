@@ -80,6 +80,10 @@ All seven increments start **pending learner work**. The earlier AI-operated F3 
 
 **Next:** R2.3D asymmetric cryptography; R2.3C minimum conceptual/guided practical checkpoint met with learner-reported AES-GCM operation and correct transfer, retain later recall and independent practical gates (see current learning state). R2.4, R3–R5 and A–G gates are unchanged. Hyper-V realism remains a separately scoped and approved operational lab; not a prerequisite for these exercises.
 
+## Applied cryptography and identity follow-through
+
+After R2.3E signatures and R2.3F agreement, use R2.3G to compare key agreement, key encapsulation and signatures by responsibility. Introduce post-quantum and hybrid key establishment at protocol level and carry the distinction into R2.4 SSH host identity, user authentication and session protection. Use the existing changed-case and delayed-recall loop. The [applied cryptography and migration plan](../plans/APPLIED-CRYPTOGRAPHY-AND-MIGRATION.md) places the observed SSH inventory in D, read-only evidence adjudication in E, and TLS identity and bounded migration rehearsal in F/G. First complete the current R2.3D checkpoint, then follow the existing sequence.
+
 ## Later connected depth
 
 - E: scoped read-only agent queries, tool authorization, least privilege, service identity, prompt injection and audit; rebuild prerequisites as needed.

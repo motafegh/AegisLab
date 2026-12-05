@@ -79,6 +79,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-05 19:52 +03:30 | [Applied cryptography and migration roadmap](2026-12-05-1952-applied-cryptography-roadmap.md) | completed / planning | stage-linked SSH inventory, identity and migration exercises adopted; Part 10 next |
 | 2026-12-04 21:28 +03:30 | [R2.3C closure and asymmetric handoff](2026-12-04-2128-symmetric-encryption-closure.md) | learner-reported guided execution / checkpoint | AES-GCM and transfer minimum met; R2.3D next |
 | 2026-12-04 21:08 +03:30 | [R2.3C symmetric encryption guided assessment](2026-12-04-2108-symmetric-encryption-guided-assessment.md) | learner reasoning / AI demo | initial predictions correct; AAD and failure transfer/personal operation open |
 | 2026-12-03 16:35 +03:30 | [R2.3B closure and encryption handoff](2026-12-03-1635-hashing-checkpoint-and-encryption-handoff.md) | learner checkpoint | minimum hashing/identity depth met; symmetric encryption next |

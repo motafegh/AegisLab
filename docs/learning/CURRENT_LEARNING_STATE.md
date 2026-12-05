@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-04 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-05 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -98,6 +98,10 @@ Learner correctly distinguished recoverable encryption from hash and predicted c
 ## R2.3C closure (December 4, later) — R2.3D next
 
 Learner-reported guided AES-GCM execution matches all expected positive, negative and replay outcomes. Correct AAD readability/integrity, failure ambiguity and investigation, replay/freshness and unprotected key distribution reasoning. Clarify modification detection vs prevention and unique source identity limits. Minimum conceptual/guided depth sufficient to proceed to R2.3D asymmetric cryptography; retain later recall and independent practical gates. [Worklog](../worklogs/2026-12-04-2128-symmetric-encryption-closure.md).
+
+## R2.3D resume point (December 5)
+
+Resume with the pending Part 10 asymmetric cryptography predictions, then learner-guided RSA-OAEP practice on disposable keys. The [applied cryptography and migration plan](../plans/APPLIED-CRYPTOGRAPHY-AND-MIGRATION.md) adds later transfer exercises after the relevant foundations and authorization. This planning session carries no new learner assessment or operating evidence.
 
 ## Next learner-owned checkpoints
 

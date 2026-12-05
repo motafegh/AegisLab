@@ -40,6 +40,8 @@ Immediate sequence: native Sigma exercise (with prerequisite repair) → first-p
 
 F/G adds practical search/indexing and security-platform exercises: Elasticsearch/Kibana foundation in F, Elastic Security/OpenSearch comparison and bounded Splunk/SPL exercise in G, with explicit blocker/deferral rules and deeper distributed search after Core. See the [industry register](INDUSTRY-TOOLS-AND-PRODUCT-STRATEGY.md) for detailed outcomes. No simultaneous platform deployments or blanket package/service authorization.
 
+The [applied cryptography and migration plan](APPLIED-CRYPTOGRAPHY-AND-MIGRATION.md) carries R2.3/R2.4 into a bounded SSH inventory in D, read-only evidence evaluation in E, and local identity, rotation and compatibility exercises in F/G. Use it at the relevant stage planning and review. The table below defines Core acceptance.
+
 ## Executable gates and exact stop lines
 
 | Stage | Demonstrable exit gate | Stop / do not imply |

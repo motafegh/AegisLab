@@ -1,6 +1,6 @@
 # Industry tooling, interoperability and product usefulness
 
-**Recorded:** 2026-11-24; **updated:** 2026-11-30 (R2.3A tool observations). **Authority:** supporting execution/learning plan under the [Core Charter v2](<AegisLab — Core Charter v2.0.md>), [Capability Execution Map v2](<AegisLab — Capability Execution Map v2.md>) and [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md). Records owner-endorsed direction from the tooling/product discussion. Specific implementations, packages, versions and deployment changes require their own decision and applicable authorization. No change to Core identity or existing safety gates.
+**Recorded:** 2026-11-24; **updated:** 2026-12-05 (cryptography and migration exercises). **Authority:** supporting execution/learning plan under the [Core Charter v2](<AegisLab — Core Charter v2.0.md>), [Capability Execution Map v2](<AegisLab — Capability Execution Map v2.md>) and [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md). Records owner-endorsed direction from the tooling/product discussion. Specific implementations, packages, versions and deployment changes require their own decision and applicable authorization. No change to Core identity or existing safety gates.
 
 ## Direction and scope
 
@@ -63,6 +63,16 @@ Status is independent of the [concept learning ledger](../learning/LEARNING_LEDG
 | Post-Core distributed systems | Elasticsearch (deeper practical competence); OpenSearch comparison; Kafka or Redpanda (justified event-stream candidate) | Deepen indexing/analysis, shards/replicas, scaling, distributed search, lifecycle/retention, access control, backups/recovery, performance, ingestion and Python integration; event streams, replay, offsets, ordering, duplicates and resource limits when justified | Pending; build on F/G, not required before first AI workflow |
 | Post-Core applied ML | scikit-learn, PyTorch, MLflow (deliberate future review) | Baseline feature/evaluation design, leakage, drift, deployment and experiment tracking; only justified models | Prior external experience not AegisLab competency |
 
+### Cryptography and migration tool reviews
+
+Use the [applied cryptography and migration plan](APPLIED-CRYPTOGRAPHY-AND-MIGRATION.md) for the exercise and evidence criteria. Apply the existing adoption review to tools surfaced by the work.
+
+| Review trigger | Tools or format | Practical decision |
+|---|---|---|
+| D, first authorized SSH connection | OpenSSH diagnostics and effective configuration, tcpdump/Wireshark if capture is authorized | Reuse current SSH and capture checkpoints. Compare capability, effective policy and session evidence. Record any visibility or permission gap and its revisit condition. |
+| F/G, local TLS and migration rehearsal | OpenSSL and an existing runtime, CycloneDX CBOM and SBOM tooling if needed | Record versions and check native capability before installing anything. Prefer the smallest local identity and rotation case. Compare a readable inventory with standardized export if interchange has a concrete consumer. |
+| After a concrete compatibility, rollout, or custody gap | OQS provider/liboqs; BoringSSL/libsodium/WebCrypto; PKCS#11 and HSM; Vault/KMS; Terraform/Ansible/Kubernetes | Candidates. Pick one reviewed tool only when the corresponding trigger in the supporting plan applies. Record compatibility, resource, licensing, telemetry, authorization and recovery constraints before any new setup. |
+
 ## Execution checkpoints (do not silently skip)
 
 - At each stage planning/closure, review applicable rows, choose a bounded exercise, state required learner depth, record commands/config, outputs, failure case, comparison and disposition. If PC unavailable, separate AI-operated demonstration from learner ownership and keep the latter pending.
@@ -84,4 +94,4 @@ Production-minded, not production-ready: documented interoperability, maintainab
 
 ## Next review
 
-C2 remains active; native Sigma R1 AI-operated increment verified, learner practical gate open; R2.3A–G expanded cryptography exercises next (see foundations rebuild), followed by R2.4. No new tool installation or product implementation authorized by recording this plan. Review C3/C5/C6 candidates at their checkpoints; schedule Wazuh in D/F and search/platform exercises in F/G. Update this register with evidence rather than creating duplicate checklists. See [current project state](../../PROJECT_STATE.md).
+C2 remains active; native Sigma R1 AI-operated increment verified, learner practical gate open; R2.3D Part 10 and guided RSA-OAEP practice are next, then R2.3E–G and R2.4. Revisit the cryptography inventory and migration tool choices at the D–G reviews above. No new tool installation or product implementation authorized by recording this plan. Review C3/C5/C6 candidates at their checkpoints; schedule Wazuh in D/F and search/platform exercises in F/G. Update this register with evidence rather than creating duplicate checklists. See [current project state](../../PROJECT_STATE.md).
