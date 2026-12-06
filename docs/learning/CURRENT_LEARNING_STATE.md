@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-05 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-06 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -102,6 +102,10 @@ Learner-reported guided AES-GCM execution matches all expected positive, negativ
 ## R2.3D resume point (December 5)
 
 Resume with the pending Part 10 asymmetric cryptography predictions, then learner-guided RSA-OAEP practice on disposable keys. The [applied cryptography and migration plan](../plans/APPLIED-CRYPTOGRAPHY-AND-MIGRATION.md) adds later transfer exercises after the relevant foundations and authorization. This planning session carries no new learner assessment or operating evidence.
+
+## R2.3D guided checkpoint (December 6) — trust bridge next
+
+Part 10 reasoning is correct for key direction, OAEP randomness, hybrid encryption, PEM versus key-file protection and public-key substitution. The learner reports running the supplied disposable WSL exercise and shared all four expected results. Record guided operation at the in-memory scope. Next learner-owned transfer: A receives a key and matching fingerprint from the same untrusted message. Explain what independent check binds that key to B before trusting it. Then begin R2.3E signatures and trust. File-backed format/custody practice, delayed recall and independent operation remain open. [Worklog](../worklogs/2026-12-06-1445-rsa-oaep-guided-checkpoint.md).
 
 ## Next learner-owned checkpoints
 

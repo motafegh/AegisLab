@@ -2,7 +2,7 @@
 
 **Adopted:** 2026-12-05, owner instruction. **Authority:** Supporting learning and exercise plan under the [Core Charter v2](<AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<AegisLab — Capability Execution Map v2.md>). The [foundations rebuild](../learning/FOUNDATION-REBUILD.md) owns lesson order, the [industry register](INDUSTRY-TOOLS-AND-PRODUCT-STRATEGY.md) owns tool decisions, and the [learning ledger](../learning/LEARNING_LEDGER.md) owns demonstrated depth.
 
-The operator question is which cryptography an authorized service actually uses, what each mechanism protects, and how to change it while preserving trust, compatibility, and recovery. Build from the same SSH evidence path already planned, then transfer to service identity and migration. These exercises sit alongside existing A–G work. They add no Core exit gates or product dependencies. The immediate learner checkpoint stays R2.3D Part 10 and guided RSA-OAEP practice.
+The operator question is which cryptography an authorized service actually uses, what each mechanism protects, and how to change it while preserving trust, compatibility, and recovery. Build from the same SSH evidence path already planned, then transfer to service identity and migration. These exercises sit alongside existing A–G work. They add no Core exit gates or product dependencies. Resume from the [current learning state](../learning/CURRENT_LEARNING_STATE.md) for the immediate checkpoint.
 
 ## Across the existing stages
 

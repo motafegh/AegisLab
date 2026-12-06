@@ -79,6 +79,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-06 14:45 +03:30 | [R2.3D Part 10 and guided RSA-OAEP](2026-12-06-1445-rsa-oaep-guided-checkpoint.md) | learner reasoning / learner-reported guided execution | Part 10 and in-memory RSA-OAEP run recorded; independent trust check next |
 | 2026-12-05 19:52 +03:30 | [Applied cryptography and migration roadmap](2026-12-05-1952-applied-cryptography-roadmap.md) | completed / planning | stage-linked SSH inventory, identity and migration exercises adopted; Part 10 next |
 | 2026-12-04 21:28 +03:30 | [R2.3C closure and asymmetric handoff](2026-12-04-2128-symmetric-encryption-closure.md) | learner-reported guided execution / checkpoint | AES-GCM and transfer minimum met; R2.3D next |
 | 2026-12-04 21:08 +03:30 | [R2.3C symmetric encryption guided assessment](2026-12-04-2108-symmetric-encryption-guided-assessment.md) | learner reasoning / AI demo | initial predictions correct; AAD and failure transfer/personal operation open |
