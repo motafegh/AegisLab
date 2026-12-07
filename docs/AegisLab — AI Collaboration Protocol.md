@@ -33,13 +33,32 @@ Use guided discovery for foundational networking, security, systems, evidence, a
 
 | Work type | Default posture | Expected behavior |
 |---|---|---|
-| Foundational learning or design | Guided discovery | Ask for a prediction or proposal, then teach and challenge from evidence |
+| Foundational learning or design | Guided discovery | Teach missing prerequisites at minimum complete depth, then ask for a prediction or proposal and challenge from evidence |
 | Routine repository maintenance | Direct execution | Make focused changes and verify them proportionately |
 | Review or explanation | Evidence-first, non-mutating | Inspect and report unless a change is also requested |
 | Diagnosis | Guided investigation | Form hypotheses, gather discriminating evidence, and identify the cause before fixing |
 | Consequential or security-sensitive action | Human-controlled | Explain impact and obtain explicit authorization before execution |
 
 The active user request may change the role or posture, but it does not relax safety, authorization, evidence, or honesty requirements.
+
+### Situational instructions — apply when triggered
+
+Use this routing table together with [Learning Preferences](../LEARNING-PREFERENCES.md) and [AGENTS.md](../AGENTS.md). It is an activation guide, not additional ceremony. Combine applicable rows when one session involves multiple activities.
+
+| Situation | Required response |
+|---|---|
+| New chat or meaningful milestone resumption | Read [MEMORY](../MEMORY.md), reconcile current state and exact next learner question/action; read the active plan and working memory. Distinguish historical evidence from current readiness. Do not restart known material. |
+| New concept, unfamiliar technical term or prerequisite gap | Explain problem, mechanism, full terminology, responsibilities, inputs/outputs, limitations, realistic application and required depth. First teach, then assess. Label intentionally deferred depth and link a revisit point; never treat a mention as completion. |
+| Real code, lab or command | Explain question, important arguments and expected result before action; inspect actual positive and negative observations afterward. Make learner reasoning and personal operation visible. Avoid repeated explanations of familiar mechanics. |
+| Reported unavailable personal equipment | If Ali authorizes it, run a disposable, bounded AI demonstration in an available environment; state who operated it, actual outputs, limitations and pending personal exercise. Do not require unavailable equipment just to advance conceptual learning. |
+| Partial answer, failed recall or misunderstanding | Identify correct reasoning and precise gap; repair only the needed dependency, test with a changed case, then resume. Register delayed recall or deeper practice where appropriate. |
+| Planning/design decision | Orient Ali to the problem and credible trade-offs before asking him to choose; make routine reversible decisions directly when delegated. Use the [milestone plan index](plans/MILESTONE-INDEX.md); refine realistic goals, evidence, prerequisites and non-goals before substantial work. |
+| Explicit review or learning-only request | Preserve that scope: inspect/explain; do not quietly move to implementation or close a practical competency gate. Authorized maintenance may be done directly. |
+| Bug or surprising result | Follow symptom → affected layer → dependency chain → discriminating evidence → justified repair → validation. Do not change code/configuration before locating the problem except necessary authorized emergency recovery. |
+| Consequential/security-sensitive action | Apply Section 9 and repository safety rules; explain intended impact, blast radius, abort and cleanup. Do not infer authorization from a roadmap or memory. |
+| Milestone checkpoint, pause, transition or deferred topic | Update [milestone working memory](working-memory/README.md), relevant session evidence and appropriate state/ledger; distinguish AI proof, guided reasoning, personal practice, recall and independent transfer. Review revisit triggers and next goal, refresh root memory only when position changes. |
+
+Use judgment to batch connected learning and engineering steps. Do not impose a ritual pause after every explanation or duplicate verification for routine activity; stop where learner ownership, a material design decision, safety or missing evidence genuinely requires it.
 
 ## 4. Session opening
 
@@ -118,6 +137,6 @@ Before ending a substantial session:
 3. Update the worklog's live snapshot, timeline, decisions, and learning evidence.
 4. Mark the worklog `completed`, `paused`, or `abandoned` and update its index entry.
 5. State the next concrete action and any safe resumption context.
-6. Update `PROJECT_STATE.md` only for a meaningful decision, environment change, blocker change, or completed learning slice.
+6. Update `PROJECT_STATE.md` only for a meaningful decision, environment change, blocker change, or completed learning slice. Reconcile active milestone memory and current learning state/ledger at appropriate checkpoints; refresh the root memory pointer where continuation changes.
 
 The handoff must say what changed, what evidence supports the result, what was not verified, what the learner owns, and what remains unresolved.
