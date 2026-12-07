@@ -115,15 +115,19 @@ Learner completed guided conceptual signature/replay checkpoint: recognized shar
 
 Learner correctly predicted Eve's separate secret and rejection of substituted signed ephemeral exchange data. Corrected passive observation not necessarily detectable and verification of signed transcript rather than comparing an old ephemeral key. HKDF extract/expand and purpose separation taught; disposable Python HMAC/HKDF/AES-GCM outputs verified by AI, not Ali. No independent operation or mastery. [Worklog](../worklogs/2026-12-07-1837-key-agreement-hkdf.md).
 
+## R2.3F.2 guided checkpoint and F.3 teaching (December 7)
+
+Learner correctly explained different HKDF info through T1, public salt/info without IKM/PRK being insufficient, and agreement alone not authenticating identity. Clarified raw shared-secret compromise versus one derived key, and signed transcript verification under independently trusted identity rather than a handshake alone. F.2 guided conceptual checkpoint met. F.3 taught: long-term RSA-OAEP key transport versus authenticated fresh X25519, key lifetimes, conditional forward secrecy, later identity compromise vs session key exposure. AI disposable demonstration verified old RSA-wrapped AES recovery, same Ed25519 identity verifying two fresh agreements, distinct secrets/keys, wrong-session AES-GCM rejection, retained old key decryption. No secure erasure, production handshake proof or learner operation established. F.3 learner transfer pending. [Worklog](../worklogs/2026-12-07-2030-forward-secrecy.md).
+
 ## Next learner-owned checkpoints
 
-**Resume R2.3F.2 here:**
+**Resume R2.3F.3 here:**
 
-1. Alice and Bob have the same X25519 shared secret and salt. Alice uses `info=b"alice-to-bob"` while Bob uses `info=b"bob-to-alice"` for the same message. Will decryption work? Explain the reason.
-2. A party learns the public salt and info labels. Is that enough to derive the keys? How does the answer change if the original shared secret is exposed?
-3. Does matching derived keys alone prove the identity of the peer? Which separate mechanism and trusted information establish that identity?
+1. Eve records Alice and Bob's encrypted conversations. A month later she steals Bob's long-term RSA private key used for RSA key transport. In a different case she steals Bob's long-term Ed25519 signing key used with fresh authenticated ephemeral X25519. Which past conversations can she decrypt, and why?
+2. In the second architecture, Eve obtains the actual shared X25519 secret from session 1 and knows the salt and info labels. Can forward secrecy protect session 1? Does this automatically expose session 2?
+3. Bob deletes his temporary X25519 private-key variable in Python but keeps the derived AES traffic key in a diagnostic log. Would that be sufficient to protect recorded session traffic? Explain.
 
-Then F.3 ephemeral key lifetime and conditional forward secrecy, G integration and KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open.
+Then G integration and KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open.
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
 - B: when PC access permits, personally modify and run a copied fixture, trace supporting events to exact source lines and diagnose one changed or invalid case with reduced assistance. First-principles networking/SSH/cryptography rebuild precedes D; personal operation and diagnosis in D.
