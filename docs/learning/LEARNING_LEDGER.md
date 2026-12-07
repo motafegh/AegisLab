@@ -1,6 +1,6 @@
 # AegisLab — Learning ledger
 
-**Updated:** 2026-12-06. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
+**Updated:** 2026-12-07. **Status:** living, non-normative learning coverage and recall tracker; not a second roadmap. Governed by [Learning Preferences](../../LEARNING-PREFERENCES.md), [Learning and Technology Strategy](../definition/learning-and-technology-strategy.md), [current learning handoff](CURRENT_LEARNING_STATE.md) and [Stage C execution](../plans/STAGE-C-EXECUTION.md).
 **Evidence:** July guided records are historical only; active learning evidence begins at the November 22 return, including [November learning/experiment reconciliation](../worklogs/2026-11-24-1953-learning-reconciliation-and-stage-c2.md). Conversation-derived assessments are explicitly distinguished from retained runtime output and AI-executed work.
 
 ## How to use
@@ -86,6 +86,8 @@ December 4 R2.3C: correct conceptual predictions and nonce/key roles; hashing vs
 December 4 R2.3C closure: learner reports running supplied AES-GCM exercise with all expected outputs (32-byte key, 21-byte encrypted output, distinct nonces/ciphertexts, original and replay success, wrong key/nonce/ciphertext/AAD rejection). Correct transfer reasoning on readable authenticated metadata, failure ambiguity, investigation, freshness and exposed shared key. Guided operation only; minimum checkpoint met, R2.3D next. Retain later recall and independent practical gates. [Worklog](../worklogs/2026-12-04-2128-symmetric-encryption-closure.md).
 
 December 6 R2.3D: correct Part 10 reasoning on recipient key roles, distinct OAEP ciphertexts, hybrid key transport, PEM versus access controls, and key substitution. Learner reports running the supplied WSL script with disposable in-memory keys and shared unequal ciphertexts, both matching-key recoveries and wrong-key rejection. Guided operation only. Independent fingerprint trust-transfer answer, file-backed format/custody practice and independent diagnosis remain open. [Worklog](../worklogs/2026-12-06-1445-rsa-oaep-guided-checkpoint.md).
+
+December 7 R2.3E guided conceptual transfer: Learner completed guided conceptual signature/replay checkpoint: recognized shared-secret forgery capability, separate trusted-key binding (mechanisms taught), semantic limits, duplicate detection, compromised public-key verifier's inability to forge a trusted sensor signature but ability to lie, and RAM-state loss/persistence. AI-operated Ed25519/HMAC/rotation/replay and X25519/HKDF/AES-GCM demonstrations recorded; no personal execution or independent mastery. R2.3F introduced; learner transfer on agreement, key derivation and peer authentication pending. File-backed custody and delayed recall remain open. [Worklog](../worklogs/2026-12-07-1722-signatures-replay-checkpoint.md).
 
 ## Active recall and ownership queue
 

@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-06 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-07 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -107,7 +107,13 @@ Resume with the pending Part 10 asymmetric cryptography predictions, then learne
 
 Part 10 reasoning is correct for key direction, OAEP randomness, hybrid encryption, PEM versus key-file protection and public-key substitution. The learner reports running the supplied disposable WSL exercise and shared all four expected results. Record guided operation at the in-memory scope. Next learner-owned transfer: A receives a key and matching fingerprint from the same untrusted message. Explain what independent check binds that key to B before trusting it. Then begin R2.3E signatures and trust. File-backed format/custody practice, delayed recall and independent operation remain open. [Worklog](../worklogs/2026-12-06-1445-rsa-oaep-guided-checkpoint.md).
 
+## R2.3E guided conceptual checkpoint (December 7) — R2.3F introduced
+
+Learner completed guided conceptual signature/replay checkpoint: recognized shared-secret forgery capability, separate trusted-key binding (mechanisms taught), semantic limits, duplicate detection, compromised public-key verifier's inability to forge a trusted sensor signature but ability to lie, and RAM-state loss/persistence. AI-operated Ed25519/HMAC/rotation/replay and X25519/HKDF/AES-GCM demonstrations recorded; no personal execution or independent mastery. R2.3F introduced; learner transfer on agreement, key derivation and peer authentication pending. File-backed custody and delayed recall remain open. [Worklog](../worklogs/2026-12-07-1722-signatures-replay-checkpoint.md).
+
 ## Next learner-owned checkpoints
+
+- R2.3F: learner explains agreement inputs, raw secret vs derived keys and unauthenticated peer substitution; personal execution when PC access permits.
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
 - B: when PC access permits, personally modify and run a copied fixture, trace supporting events to exact source lines and diagnose one changed or invalid case with reduced assistance. First-principles networking/SSH/cryptography rebuild precedes D; personal operation and diagnosis in D.
