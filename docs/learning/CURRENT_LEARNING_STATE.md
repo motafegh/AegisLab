@@ -111,14 +111,19 @@ Part 10 reasoning is correct for key direction, OAEP randomness, hybrid encrypti
 
 Learner completed guided conceptual signature/replay checkpoint: recognized shared-secret forgery capability, separate trusted-key binding (mechanisms taught), semantic limits, duplicate detection, compromised public-key verifier's inability to forge a trusted sensor signature but ability to lie, and RAM-state loss/persistence. AI-operated Ed25519/HMAC/rotation/replay and X25519/HKDF/AES-GCM demonstrations recorded; no personal execution or independent mastery. R2.3F introduced; learner transfer on agreement, key derivation and peer authentication pending. File-backed custody and delayed recall remain open. [Worklog](../worklogs/2026-12-07-1722-signatures-replay-checkpoint.md).
 
+## R2.3F.1 guided agreement checkpoint and F.2 teaching (December 7)
+
+Learner correctly predicted Eve's separate secret and rejection of substituted signed ephemeral exchange data. Corrected passive observation not necessarily detectable and verification of signed transcript rather than comparing an old ephemeral key. HKDF extract/expand and purpose separation taught; disposable Python HMAC/HKDF/AES-GCM outputs verified by AI, not Ali. No independent operation or mastery. [Worklog](../worklogs/2026-12-07-1837-key-agreement-hkdf.md).
+
 ## Next learner-owned checkpoints
 
-**Resume R2.3F here.** After the initial agreement answers and corrective teaching, the following two learner questions were left unanswered while Ali asked about depth/revisit planning and memory structure. Ask those questions before advancing; do not mark them answered based on AI demos. See [active milestone memory](../working-memory/R2.3-cryptography.md) and [focused completion plan](../plans/R2.3-CRYPTOGRAPHY-COMPLETION.md).
+**Resume R2.3F.2 here:**
 
-1. Eve passively observes both X25519 public keys and cannot modify the traffic. She generates her own X25519 pair and independently calculates a shared secret using Bob's public key. Will that equal the original Alice/Bob secret? Explain why.
-2. Bob signs the handshake transcript (including the temporary exchange keys) using his long-term Ed25519 private key. Eve substitutes Bob's temporary X25519 public key. Alice already has Bob's trusted Ed25519 public key. What happens to signature verification, and should Alice continue the handshake?
+1. Alice and Bob have the same X25519 shared secret and salt. Alice uses `info=b"alice-to-bob"` while Bob uses `info=b"bob-to-alice"` for the same message. Will decryption work? Explain the reason.
+2. A party learns the public salt and info labels. Is that enough to derive the keys? How does the answer change if the original shared secret is exposed?
+3. Does matching derived keys alone prove the identity of the peer? Which separate mechanism and trusted information establish that identity?
 
-Then complete HKDF extract/expand, ephemeral key lifetime and conditional forward secrecy, and G integration/transfer before R2.4. Personal execution when PC access permits.
+Then F.3 ephemeral key lifetime and conditional forward secrecy, G integration and KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open.
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
 - B: when PC access permits, personally modify and run a copied fixture, trace supporting events to exact source lines and diagnose one changed or invalid case with reduced assistance. First-principles networking/SSH/cryptography rebuild precedes D; personal operation and diagnosis in D.

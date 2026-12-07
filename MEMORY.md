@@ -5,9 +5,9 @@
 ## Resume here
 
 - **Project stage:** C — optional local AI investigation; engineering implementation provisional, usefulness not accepted. B software verified on synthetic material; learner practical ownership open.
-- **Active learning milestone:** R2.3 — cryptography and trust foundations, at F (X25519 agreement and derivation). E guided conceptual checkpoint recorded. A–D minimum-depth checkpoints recorded; these are not independent mastery.
+- **Active learning milestone:** R2.3 — cryptography and trust foundations, at F.2 (HKDF); F.1 agreement/identity guided checkpoint recorded. E guided conceptual checkpoint recorded. A–D minimum-depth checkpoints recorded; these are not independent mastery.
 - **Active milestone memory:** [R2.3 cryptography](docs/working-memory/R2.3-cryptography.md). **Plan:** [R2.3 completion](docs/plans/R2.3-CRYPTOGRAPHY-COMPLETION.md), under [foundations rebuild](docs/learning/FOUNDATION-REBUILD.md).
-- **Next:** resume the two unanswered agreement/identity transfer questions in the [active learning handoff](docs/learning/CURRENT_LEARNING_STATE.md#next-learner-owned-checkpoints); teach/assess the remaining HKDF, ephemeral-key and integration foundations at minimum complete depth. No new learner assessment was completed during the memory-system review.
+- **Next:** resume the HKDF changed-context, compromise and identity questions in the [active learning handoff](docs/learning/CURRENT_LEARNING_STATE.md#next-learner-owned-checkpoints); then ephemeral-key lifetime, conditional forward secrecy and G integration. HKDF taught and AI demo verified; learner transfer pending.
 - **Then:** R2.4 SSH foundations → R3 focused C2–C5 investigation → R4 C6–C8 evaluation → R5 authorized D lab. See [milestone plan index](docs/plans/MILESTONE-INDEX.md).
 - **Open:** personal R1 native Sigma and B detector workflow; personal cryptography practice where not yet demonstrated, key-file custody and delayed recall. Learner reports PC unavailable; AI demos are allowed, not personal execution. Hyper-V readiness is historical read-only evidence, not deployment approval. No pre-November 22 learning credited without re-establishment.
 

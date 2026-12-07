@@ -98,3 +98,5 @@ December 7 R2.3E guided conceptual transfer: Learner completed guided conceptual
 - At next meaningful handoff, review two older concepts through delayed recall or transfer (e.g. socket ownership in inference and duplicate delivery in collection), not rote repetition.
 
 Do not mark stable recall or independent practical mastery until supported by a later learner-owned demonstration. Keep the state summary short; update this ledger and link dated worklogs rather than recreating a competing curriculum.
+
+December 7 R2.3F.1/F.2: correct guided conclusions about passive unrelated shared-secret computation and rejecting changed signed exchange keys; refined passive observer detection and signed-transcript vs prior ephemeral-key comparison. HKDF extract/expand, context, salt and compromise taught; actual AI demo verified HMAC extract/first block, directional keys, salt, length and AES-GCM rejection. Learner HKDF changed-case reasoning and personal execution pending. [Worklog](../worklogs/2026-12-07-1837-key-agreement-hkdf.md). Revisit in SSH/TLS and delayed recall; no independent competence promotion.

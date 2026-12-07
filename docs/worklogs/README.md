@@ -81,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-07 18:37 +03:30 | [R2.3F.1 agreement reassessment and F.2 HKDF](2026-12-07-1837-key-agreement-hkdf.md) | F.1 guided checkpoint; F.2 AI demo | Two correct conclusions refined; HKDF actual controls, learner transfer pending |
 | 2026-12-07 18:14 +03:30 | [Situational instruction routing](2026-12-07-1814-situational-instruction-routing.md) | completed (documentation) | Explicit when-to-apply teaching and collaboration instructions; preferences preserved |
 | 2026-12-07 17:54 +03:30 | [Milestone memory and planning](2026-12-07-1754-milestone-memory-and-planning.md) | completed (documentation) | Compact memory, plan index, R2.3 record and exact pending handoff; no new learner evidence |
 | 2026-12-07 17:22 +03:30 | [R2.3E signatures/replay and F introduction](2026-12-07-1722-signatures-replay-checkpoint.md) | guided conceptual checkpoint / AI-operated labs | Learner transfer and observed X25519/HKDF results; R2.3F assessment pending |
