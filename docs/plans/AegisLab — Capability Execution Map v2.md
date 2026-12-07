@@ -56,6 +56,8 @@ The [applied cryptography and migration plan](APPLIED-CRYPTOGRAPHY-AND-MIGRATION
 
 ## Active stage detail
 
+Use the [milestone plan index](MILESTONE-INDEX.md) to select or refine the executable plan for the active milestone; the [root memory](../../MEMORY.md) routes to the exact current work. Existing gates below and above remain controlling.
+
 See [Stage C execution plan](STAGE-C-EXECUTION.md) for C1-C8 milestones and the current candidate contract. The [learning ledger](../learning/LEARNING_LEDGER.md) tracks depth and recall across stages; it does not replace these gates.
 
 ## Industry competence and product relevance

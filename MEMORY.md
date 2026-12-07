@@ -1,0 +1,28 @@
+# AegisLab — Current memory
+
+**Updated:** 2026-12-07. **Purpose:** compact entry point for Ali and future AI collaborators. Read this first; follow links for detail. This is a routing summary, not a new source of authority, transcript, or duplicate learning ledger. [PROJECT_STATE.md](PROJECT_STATE.md) owns engineering position; [current learning state](docs/learning/CURRENT_LEARNING_STATE.md) owns the exact learner handoff. If this summary is stale, reconcile against those owners and current evidence before starting.
+
+## Resume here
+
+- **Project stage:** C — optional local AI investigation; engineering implementation provisional, usefulness not accepted. B software verified on synthetic material; learner practical ownership open.
+- **Active learning milestone:** R2.3 — cryptography and trust foundations, at F (X25519 agreement and derivation). E guided conceptual checkpoint recorded. A–D minimum-depth checkpoints recorded; these are not independent mastery.
+- **Active milestone memory:** [R2.3 cryptography](docs/working-memory/R2.3-cryptography.md). **Plan:** [R2.3 completion](docs/plans/R2.3-CRYPTOGRAPHY-COMPLETION.md), under [foundations rebuild](docs/learning/FOUNDATION-REBUILD.md).
+- **Next:** resume the two unanswered agreement/identity transfer questions in the [active learning handoff](docs/learning/CURRENT_LEARNING_STATE.md#next-learner-owned-checkpoints); teach/assess the remaining HKDF, ephemeral-key and integration foundations at minimum complete depth. No new learner assessment was completed during the memory-system review.
+- **Then:** R2.4 SSH foundations → R3 focused C2–C5 investigation → R4 C6–C8 evaluation → R5 authorized D lab. See [milestone plan index](docs/plans/MILESTONE-INDEX.md).
+- **Open:** personal R1 native Sigma and B detector workflow; personal cryptography practice where not yet demonstrated, key-file custody and delayed recall. Learner reports PC unavailable; AI demos are allowed, not personal execution. Hyper-V readiness is historical read-only evidence, not deployment approval. No pre-November 22 learning credited without re-establishment.
+
+## Where to read or record
+
+| Question | Canonical or detailed owner |
+|---|---|
+| Why the project exists and what it must protect | [Project Definition](<docs/AegisLab — Project Definition v1.0.md>), [Core Charter v2](<docs/plans/AegisLab — Core Charter v2.0.md>) |
+| Which milestones and gates matter? | [Capability Execution Map v2](<docs/plans/AegisLab — Capability Execution Map v2.md>), [milestone plan index](docs/plans/MILESTONE-INDEX.md) |
+| What exists or is blocked? | [PROJECT_STATE.md](PROJECT_STATE.md) and current source/runtime evidence |
+| How should AI teach? | [Learning Preferences](LEARNING-PREFERENCES.md), [AGENTS.md](AGENTS.md) |
+| What has Ali actually demonstrated? | [Current learning state](docs/learning/CURRENT_LEARNING_STATE.md), [Learning Ledger](docs/learning/LEARNING_LEDGER.md) |
+| What happened within a milestone? | [Milestone working memories](docs/working-memory/README.md), [dated session worklogs](docs/worklogs/README.md) |
+| When will topics deepen? | [Foundations rebuild](docs/learning/FOUNDATION-REBUILD.md), [applied cryptography](docs/plans/APPLIED-CRYPTOGRAPHY-AND-MIGRATION.md), [industry tool strategy](docs/plans/INDUSTRY-TOOLS-AND-PRODUCT-STRATEGY.md) |
+
+## Maintenance
+
+At a meaningful checkpoint update the affected owner, active milestone memory and relevant session evidence; refresh the short resume block only when position or blocker changes. Move the active pointer when a milestone closes, retaining its record. Keep this file short (normally one to two screens of current position plus the index); never append the entire project history. Follow [working-memory rules](docs/working-memory/README.md). Earlier July work and legacy M0–M17 route are preserved history, not the active plan.

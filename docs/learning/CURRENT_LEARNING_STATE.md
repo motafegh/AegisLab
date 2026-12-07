@@ -113,7 +113,12 @@ Learner completed guided conceptual signature/replay checkpoint: recognized shar
 
 ## Next learner-owned checkpoints
 
-- R2.3F: learner explains agreement inputs, raw secret vs derived keys and unauthenticated peer substitution; personal execution when PC access permits.
+**Resume R2.3F here.** After the initial agreement answers and corrective teaching, the following two learner questions were left unanswered while Ali asked about depth/revisit planning and memory structure. Ask those questions before advancing; do not mark them answered based on AI demos. See [active milestone memory](../working-memory/R2.3-cryptography.md) and [focused completion plan](../plans/R2.3-CRYPTOGRAPHY-COMPLETION.md).
+
+1. Eve passively observes both X25519 public keys and cannot modify the traffic. She generates her own X25519 pair and independently calculates a shared secret using Bob's public key. Will that equal the original Alice/Bob secret? Explain why.
+2. Bob signs the handshake transcript (including the temporary exchange keys) using his long-term Ed25519 private key. Eve substitutes Bob's temporary X25519 public key. Alice already has Bob's trusted Ed25519 public key. What happens to signature verification, and should Alice continue the handshake?
+
+Then complete HKDF extract/expand, ephemeral key lifetime and conditional forward secrecy, and G integration/transfer before R2.4. Personal execution when PC access permits.
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
 - B: when PC access permits, personally modify and run a copied fixture, trace supporting events to exact source lines and diagnose one changed or invalid case with reduced assistance. First-principles networking/SSH/cryptography rebuild precedes D; personal operation and diagnosis in D.

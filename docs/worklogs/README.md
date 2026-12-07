@@ -2,6 +2,8 @@
 
 ## Purpose and authority
 
+The [milestone working-memory index](../working-memory/README.md) groups session evidence by active milestone, without replacing dated worklogs. The [root memory](../../MEMORY.md) routes to active work.
+
 Worklogs are version-controlled, human- and agent-readable records of substantial AegisLab sessions. They preserve live resumption context, meaningful actions, evidence, decisions, problems, learning, and handoffs without depending on an agent's context window.
 
 Worklogs are non-normative historical evidence. Current inspection, the canonical Project Definition, accepted charters, active plans, and `PROJECT_STATE.md` remain stronger sources according to `AGENTS.md`. A worklog must never silently override them.
@@ -79,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-07 17:54 +03:30 | [Milestone memory and planning](2026-12-07-1754-milestone-memory-and-planning.md) | completed (documentation) | Compact memory, plan index, R2.3 record and exact pending handoff; no new learner evidence |
 | 2026-12-07 17:22 +03:30 | [R2.3E signatures/replay and F introduction](2026-12-07-1722-signatures-replay-checkpoint.md) | guided conceptual checkpoint / AI-operated labs | Learner transfer and observed X25519/HKDF results; R2.3F assessment pending |
 | 2026-12-06 14:45 +03:30 | [R2.3D Part 10 and guided RSA-OAEP](2026-12-06-1445-rsa-oaep-guided-checkpoint.md) | learner reasoning / learner-reported guided execution | Part 10 and in-memory RSA-OAEP run recorded; independent trust check next |
 | 2026-12-05 19:52 +03:30 | [Applied cryptography and migration roadmap](2026-12-05-1952-applied-cryptography-roadmap.md) | completed / planning | stage-linked SSH inventory, identity and migration exercises adopted; Part 10 next |

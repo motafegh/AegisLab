@@ -5,7 +5,7 @@
 ## Authority and startup
 
 1. Respect the active user request, higher-level safety requirements, and inspected repository/runtime evidence.
-2. Read `PROJECT_STATE.md` and the [Project Definition](<docs/AegisLab — Project Definition v1.0.md>) / relevant normative definition parts; preserve identity, truth and human-control invariants.
+2. Begin with [MEMORY.md](MEMORY.md), the compact routing summary. Read `PROJECT_STATE.md` and the [Project Definition](<docs/AegisLab — Project Definition v1.0.md>) / relevant normative definition parts; preserve identity, truth and human-control invariants.
 3. For current implementation use Core Charter v2 and Capability Execution Map v2; use old [v1 Charter](<docs/plans/AegisLab — Core Charter v1.0.md>), [M0–M17 Map](<docs/plans/AegisLab — Core Execution Map.md>) and [M5 Docker plan](<docs/plans/AegisLab — M5 Docker Learning and Execution Plan.md>) **only for historical learning and later opt-in comparison**.
 4. Read [AI Collaboration Protocol](<docs/AegisLab — AI Collaboration Protocol.md>), [Learning Preferences](LEARNING-PREFERENCES.md), [Current Learning State](docs/learning/CURRENT_LEARNING_STATE.md) and relevant recent [worklogs](docs/worklogs/README.md) when substantial work or teaching warrants it.
 5. Begin by inspecting `git status --short --branch`, refs and local state. Preserve all existing user work. Inspect relevant sources before asking repeat questions.
@@ -44,6 +44,12 @@ Batch connected security/systems, AI/software and industry-tool learning within 
 Use [Stage C execution](docs/plans/STAGE-C-EXECUTION.md) for the approved C1-C8 milestone checklist; update [Learning Ledger](docs/learning/LEARNING_LEDGER.md) at meaningful checkpoints alongside the current learning handoff. Keep exploratory probes, integrated software, semantic adjudication and learner ownership distinct.
 
 Review [Industry Tools and Product Strategy](docs/plans/INDUSTRY-TOOLS-AND-PRODUCT-STRATEGY.md) at milestone planning and closure. Track practical tool exposure separately from dependency adoption and learner conceptual depth; record explicit deferrals, alternatives and revisit triggers. Do not install or expose a service simply to satisfy a checklist.
+
+## Milestone continuity and planning
+
+- Use the [milestone plan index](docs/plans/MILESTONE-INDEX.md) to identify the active goal, reuse the existing execution plan or refine a focused plan before substantial new work. Do not pre-plan distant implementation detail or duplicate authoritative plans.
+- Maintain one [milestone working-memory record](docs/working-memory/README.md) for a meaningful active milestone, linking dated session worklogs, evidence, corrections, learner-owned actions, outstanding gaps and exact continuation. Existing worklogs remain detailed session evidence; do not create parallel transcripts. Preserve the established project/learning state and ledger owners.
+- Refresh the compact root MEMORY resume block at meaningful changes of position or blocker; update relevant canonical records and milestone memory before pausing/closing. Keep personal and AI execution, engineering proof and competence separate. Future chats resume the exact pending question or action rather than restarting. No mandatory logging of every reply.
 
 ## Worklogs, changes and verification
 
