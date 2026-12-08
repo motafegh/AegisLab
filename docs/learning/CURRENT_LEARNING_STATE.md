@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-07 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-08 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -121,13 +121,15 @@ Learner correctly explained different HKDF info through T1, public salt/info wit
 
 ## Next learner-owned checkpoints
 
-**Resume R2.3F.3 here:**
+**Next teaching session: R2.3G.1 integrated exchange/evidence workflow.** Ali requested an assistant-led comprehensive review and worked answers to F.3 on December 8; [Review and worked answers](../worklogs/2026-12-08-2039-comprehensive-review-and-forward-secrecy-worked-answers.md). No learner response or gate closure. Incorporate a short F.3 compromise/lifetime transfer in G.1 rather than requiring the same worksheet again. The original questions remain available for spaced recall:
+
+**R2.3F.3 learner transfer (still open):**
 
 1. Eve records Alice and Bob's encrypted conversations. A month later she steals Bob's long-term RSA private key used for RSA key transport. In a different case she steals Bob's long-term Ed25519 signing key used with fresh authenticated ephemeral X25519. Which past conversations can she decrypt, and why?
 2. In the second architecture, Eve obtains the actual shared X25519 secret from session 1 and knows the salt and info labels. Can forward secrecy protect session 1? Does this automatically expose session 2?
 3. Bob deletes his temporary X25519 private-key variable in Python but keeps the derived AES traffic key in a diagnostic log. Would that be sufficient to protect recorded session traffic? Explain.
 
-Then G integration and KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open.
+G.1 integration and G.2 KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open.
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
 - B: when PC access permits, personally modify and run a copied fixture, trace supporting events to exact source lines and diagnose one changed or invalid case with reduced assistance. First-principles networking/SSH/cryptography rebuild precedes D; personal operation and diagnosis in D.

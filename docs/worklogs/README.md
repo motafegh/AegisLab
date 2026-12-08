@@ -81,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-08 20:39 +03:30 | [Comprehensive review and forward secrecy answers](2026-12-08-2039-comprehensive-review-and-forward-secrecy-worked-answers.md) | completed (assistant recap; learner transfer open) | Reviewed post-return concepts; worked F.3 answers, G.1 teaching next |
 | 2026-12-07 20:30 +03:30 | [R2.3F.2 checkpoint and forward secrecy](2026-12-07-2030-forward-secrecy.md) | learner reasoning / AI demo | HKDF guided checkpoint; F.3 conditional forward secrecy taught and transfer pending |
 | 2026-12-07 18:37 +03:30 | [R2.3F.1 agreement reassessment and F.2 HKDF](2026-12-07-1837-key-agreement-hkdf.md) | F.1 guided checkpoint; F.2 AI demo | Two correct conclusions refined; HKDF actual controls, learner transfer pending |
 | 2026-12-07 18:14 +03:30 | [Situational instruction routing](2026-12-07-1814-situational-instruction-routing.md) | completed (documentation) | Explicit when-to-apply teaching and collaboration instructions; preferences preserved |

@@ -1,13 +1,13 @@
 # AegisLab — Current memory
 
-**Updated:** 2026-12-07. **Purpose:** compact entry point for Ali and future AI collaborators. Read this first; follow links for detail. This is a routing summary, not a new source of authority, transcript, or duplicate learning ledger. [PROJECT_STATE.md](PROJECT_STATE.md) owns engineering position; [current learning state](docs/learning/CURRENT_LEARNING_STATE.md) owns the exact learner handoff. If this summary is stale, reconcile against those owners and current evidence before starting.
+**Updated:** 2026-12-08. **Purpose:** compact entry point for Ali and future AI collaborators. Read this first; follow links for detail. This is a routing summary, not a new source of authority, transcript, or duplicate learning ledger. [PROJECT_STATE.md](PROJECT_STATE.md) owns engineering position; [current learning state](docs/learning/CURRENT_LEARNING_STATE.md) owns the exact learner handoff. If this summary is stale, reconcile against those owners and current evidence before starting.
 
 ## Resume here
 
 - **Project stage:** C — optional local AI investigation; engineering implementation provisional, usefulness not accepted. B software verified on synthetic material; learner practical ownership open.
-- **Active learning milestone:** R2.3 — cryptography and trust foundations, at F.3 (ephemeral keys and forward secrecy); F.1 agreement/identity and F.2 HKDF guided checkpoints recorded. E guided conceptual checkpoint recorded. A–D minimum-depth checkpoints recorded; these are not independent mastery.
+- **Active learning milestone:** R2.3 — cryptography and trust foundations, at the F.3 → G.1 teaching handoff; F.1 agreement/identity and F.2 HKDF guided checkpoints recorded. E guided conceptual checkpoint recorded. A–D minimum-depth checkpoints recorded; these are not independent mastery.
 - **Active milestone memory:** [R2.3 cryptography](docs/working-memory/R2.3-cryptography.md). **Plan:** [R2.3 completion](docs/plans/R2.3-CRYPTOGRAPHY-COMPLETION.md), under [foundations rebuild](docs/learning/FOUNDATION-REBUILD.md).
-- **Next:** resume the forward-secrecy compromise/lifetime questions in the [active learning handoff](docs/learning/CURRENT_LEARNING_STATE.md#next-learner-owned-checkpoints); then G integration. F.3 taught and AI demo verified; learner transfer pending.
+- **Next:** G.1 integrated exchange/evidence workflow; F.3 taught, AI demo verified and [Review and worked answers](docs/worklogs/2026-12-08-2039-comprehensive-review-and-forward-secrecy-worked-answers.md) provided at Ali's request. Learner transfer remains open; revisit via a short integrated changed case, then G.2 KEM/hybrid.
 - **Then:** R2.4 SSH foundations → R3 focused C2–C5 investigation → R4 C6–C8 evaluation → R5 authorized D lab. See [milestone plan index](docs/plans/MILESTONE-INDEX.md).
 - **Open:** personal R1 native Sigma and B detector workflow; personal cryptography practice where not yet demonstrated, key-file custody and delayed recall. Learner reports PC unavailable; AI demos are allowed, not personal execution. Hyper-V readiness is historical read-only evidence, not deployment approval. No pre-November 22 learning credited without re-establishment.
 
