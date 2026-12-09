@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-08 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-09 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -121,7 +121,13 @@ Learner correctly explained different HKDF info through T1, public salt/info wit
 
 ## Next learner-owned checkpoints
 
-**Next teaching session: R2.3G.1 integrated exchange/evidence workflow.** Ali requested an assistant-led comprehensive review and worked answers to F.3 on December 8; [Review and worked answers](../worklogs/2026-12-08-2039-comprehensive-review-and-forward-secrecy-worked-answers.md). No learner response or gate closure. Incorporate a short F.3 compromise/lifetime transfer in G.1 rather than requiring the same worksheet again. The original questions remain available for spaced recall:
+**Next learner-owned checkpoint: R2.3G.1 integrated transfer, including F.3.** [G.1 integrated workflow](../worklogs/2026-12-09-1623-integrated-cryptography-workflow.md): AI-operated actual disposable experiment demonstrated authenticated exchange, direction-separated HKDF keys, AES-GCM and signed events, replay and cross-session duplicate controls, RAM state loss, fabricated claim, and session-secret compromise. No new learner assessment or personal operation. Answer these three taught changed cases before G.2:
+
+1. A previously accepted signed event is sent in a new authenticated session under a fresh key and sequence. Which cryptographic checks pass, and what application state prevents counting it again?
+2. Eve later obtains only Bob's identity signing key vs the session-1 raw shared secret. Which stored ciphertext becomes recoverable, and what happens to independent session 2?
+3. A cryptographically valid event claims SSH login success, but independent log/telemetry evidence is absent. What has been established, and what conclusion must remain unproven?
+
+**Prior review context:** Ali requested an assistant-led comprehensive review and worked answers to F.3 on December 8; [Review and worked answers](../worklogs/2026-12-08-2039-comprehensive-review-and-forward-secrecy-worked-answers.md). No learner response or gate closure. Incorporate a short F.3 compromise/lifetime transfer in G.1 rather than requiring the same worksheet again. The original questions remain available for spaced recall:
 
 **R2.3F.3 learner transfer (still open):**
 
