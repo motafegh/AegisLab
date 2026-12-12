@@ -37,6 +37,8 @@ AI may draft architecture, write routine source, tests and docs, and suggest deb
 
 For each meaningful capability, state a concrete operator question, predict behavior, run a small practical test, inspect evidence, challenge a negative or changed case and record what the learner personally did. Escalate explanation for novel trust boundaries and failures, not for every familiar command. Do not assess concepts before teaching them. Keep guided, prompted, stable recall and independent transfer distinct.
 
+- Apply [AI-first experiments and personal practical ownership](LEARNING-PREFERENCES.md#ai-first-experiments-and-personal-practical-ownership): AI demonstration can preserve conceptual momentum during unavailable equipment; queue learner-owned work in the milestone plan/working memory, consolidate related labs, and revisit when access permits before claiming the missing competence or relying on it. Do not equate AI execution or copied unchanged commands with independent practical ownership. No gate waiver.
+
 Batch connected security/systems, AI/software and industry-tool learning within the same project. Do not trade away foundational understanding for code throughput. Assess through open-ended predictions, diagnosis, code reading and practical transfer; multiple choice is supplementary.
 
 ## Active execution and learning records

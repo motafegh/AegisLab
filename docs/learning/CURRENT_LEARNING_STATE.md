@@ -1,6 +1,6 @@
 # AegisLab Current Learning State
 
-**Updated:** 2026-12-09 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
+**Updated:** 2026-12-12 | **Status:** pre-return learning reset by owner; post-return Stage B guided reasoning retained, practical ownership open; Stage C and foundations rebuild active.
 **Authority:** Non-normative, evidence-aware learner handoff. See [Core Charter v2](<../plans/AegisLab — Core Charter v2.0.md>) and [Capability Execution Map v2](<../plans/AegisLab — Capability Execution Map v2.md>).
 
 ## Current prerequisite baseline — owner reset 2026-11-26
@@ -135,7 +135,7 @@ Learner correctly explained different HKDF info through T1, public salt/info wit
 2. In the second architecture, Eve obtains the actual shared X25519 secret from session 1 and knows the salt and info labels. Can forward secrecy protect session 1? Does this automatically expose session 2?
 3. Bob deletes his temporary X25519 private-key variable in Python but keeps the derived AES traffic key in a diagnostic log. Would that be sufficient to protect recorded session traffic? Explain.
 
-G.1 integration and G.2 KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open.
+G.1 integration and G.2 KEM/hybrid bridge, then R2.4. Personal operation and delayed recall remain open. On December 12 Ali approved the standing [AI-first practical ownership policy](../../LEARNING-PREFERENCES.md#ai-first-experiments-and-personal-practical-ownership) and [three consolidated personal labs](../plans/R2.3-CRYPTOGRAPHY-COMPLETION.md#consolidated-learner-owned-practice-owner-approved-december-12), queued for suitable restored access. Continue conceptual progress; no learner answer, demonstration or practical gate promotion today.
 
 - C2: evaluate an actual output from the paired comparison and the candidate output contract in the [Stage C execution plan](../plans/STAGE-C-EXECUTION.md); explain how missing target identity is represented, scope derived from existing event IDs, and syntactic validity distinguished from semantic support and usefulness.
 - B: when PC access permits, personally modify and run a copied fixture, trace supporting events to exact source lines and diagnose one changed or invalid case with reduced assistance. First-principles networking/SSH/cryptography rebuild precedes D; personal operation and diagnosis in D.

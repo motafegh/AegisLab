@@ -105,6 +105,24 @@ Move from theory to commands, code, logs, tests, diagrams, or other observable e
 
 Progress by focused **sessions and milestones**, not arbitrary day-based schedules.
 
+### AI-first experiments and personal practical ownership
+
+Do not choose between AI-first learning and personal practice as if one replaces the other. AI-operated experiments are useful for conceptual learning, prediction and guided interpretation, especially when my computer is unavailable. Continue the conceptual roadmap using disposable verified demonstrations when I cannot operate my own equipment; do not assume my access has been restored or block progress solely on unavailable equipment. Keep practical ownership and formally required gates open.
+
+Do not require me to repeat every AI experiment or memorize every command/API. Group related concepts into a small number of substantial, coherent practical labs with realistic operator goals. Schedule them in the applicable milestone plan and record deferred work in its working memory and current learning handoff. On restored access, prioritize that queue at the next suitable session, before relying on the missing practical skill or claiming independent competence. Reuse earlier demonstrated guided practice; target missing skills and changed cases rather than replaying identical scripts.
+
+For each learner-owned lab, I should:
+1. Explain the problem and predict an observable result before execution.
+2. Read and explain the important code/commands, inputs, outputs, responsibilities and trust boundaries; AI may prepare routine code and scaffolding.
+3. Personally perform the meaningful operation and inspect the actual evidence.
+4. Deliberately change a safe input, condition or component and observe the resulting behavior or failure.
+5. Diagnose the affected layer from evidence, propose a justified correction, and verify it; progressively reduce AI assistance.
+6. Explain what the result proves, what it does not prove, and the implications for a different realistic situation.
+
+AI may prepare experiments, implement routine code, review, explain and collaborate in debugging. I must develop ownership of engineering intent, security constraints, predictions, interpretation, diagnosis, evaluation and eventual independent transfer. AI must not silently perform the learner-critical steps for me unless I explicitly request a worked demonstration; record that as AI-owned, not my achievement. The goal is the ability to direct, evaluate, challenge, troubleshoot and take responsibility for AI-generated engineering work, not to write every line from memory.
+
+Distinguish conceptual understanding, predictive reasoning, guided observation of AI execution, personal guided operation, delayed recall, independent changed-case diagnosis and practical engineering transfer. Check actual learner evidence and assistance level; neither reading an explanation, seeing successful AI output, nor simply running an unchanged script establishes independent skill. Keep conceptual progress moving while practical debt is tracked, never silently waived. Revisit skills during real project use rather than force redundant isolation exercises.
+
 ## 6. Explain Commands, Labs, and Bugs Properly
 
 During live work, proceed step by step.

@@ -1,6 +1,6 @@
 # AegisLab Project State
 
-**Updated:** 2026-12-09 | **Authority:** non-normative handoff; current Git/runtime and active normative documents control.
+**Updated:** 2026-12-12 | **Authority:** non-normative handoff; current Git/runtime and active normative documents control.
 **Active authority:** [Project Definition](<docs/AegisLab — Project Definition v1.0.md>), [Core Charter v2](<docs/plans/AegisLab — Core Charter v2.0.md>), [Capability Execution Map v2](<docs/plans/AegisLab — Capability Execution Map v2.md>).
 **Prior route:** [Charter v1](<docs/plans/AegisLab — Core Charter v1.0.md>), [M0–M17 Map](<docs/plans/AegisLab — Core Execution Map.md>) and [M5 Docker planning](<docs/plans/AegisLab — M5 Docker Learning and Execution Plan.md>) are preserved history, **not active next steps**.
 
@@ -153,3 +153,7 @@ Learner correctly explained different HKDF info through T1, public salt/info wit
 ## G.1 integrated cryptography demonstration (2026-12-09)
 
 [G.1 integrated workflow](docs/worklogs/2026-12-09-1623-integrated-cryptography-workflow.md): AI operated disposable in-memory Python cryptography experiment. Both authenticated exchanges agreed; key substitution, invalid signer, altered record and wrong direction key rejected; exact replay and cross-session duplicate rejected by separate application state; lost RAM state accepted duplicate; signed fabricated claim admitted cryptographically, not independently established truth; raw secret exposure reproduced corresponding traffic key, rejected by independent session 2. All assertions passed. No product changes, secure erasure, deployment or learner operation. Three integrated learner transfer questions next, then G.2.
+
+## Owner-approved practical learning policy (2026-12-12)
+
+[Decision worklog](docs/worklogs/2026-12-12-1707-practical-learning-ownership-policy.md): standing AI-first practical ownership and three consolidated personal cryptography labs adopted. Continue conceptual milestones when PC access is unavailable, confirm access before personal work and reopen the queued skills at a suitable milestone. No new learner evidence, authorization or engineering capability; existing G.1 questions and gates unchanged.

@@ -1,6 +1,6 @@
 # AegisLab — Current memory
 
-**Updated:** 2026-12-09. **Purpose:** compact entry point for Ali and future AI collaborators. Read this first; follow links for detail. This is a routing summary, not a new source of authority, transcript, or duplicate learning ledger. [PROJECT_STATE.md](PROJECT_STATE.md) owns engineering position; [current learning state](docs/learning/CURRENT_LEARNING_STATE.md) owns the exact learner handoff. If this summary is stale, reconcile against those owners and current evidence before starting.
+**Updated:** 2026-12-12. **Purpose:** compact entry point for Ali and future AI collaborators. Read this first; follow links for detail. This is a routing summary, not a new source of authority, transcript, or duplicate learning ledger. [PROJECT_STATE.md](PROJECT_STATE.md) owns engineering position; [current learning state](docs/learning/CURRENT_LEARNING_STATE.md) owns the exact learner handoff. If this summary is stale, reconcile against those owners and current evidence before starting.
 
 ## Resume here
 
@@ -9,7 +9,7 @@
 - **Active milestone memory:** [R2.3 cryptography](docs/working-memory/R2.3-cryptography.md). **Plan:** [R2.3 completion](docs/plans/R2.3-CRYPTOGRAPHY-COMPLETION.md), under [foundations rebuild](docs/learning/FOUNDATION-REBUILD.md).
 - **Next:** answer the three short integrated transfer questions in the [active learning handoff](docs/learning/CURRENT_LEARNING_STATE.md#next-learner-owned-checkpoints). [G.1 integrated workflow](docs/worklogs/2026-12-09-1623-integrated-cryptography-workflow.md) recorded actual AI demonstration, including cross-session duplicate, state loss and key-compromise controls. F.3/G.1 learner transfer remains open; then G.2 KEM/hybrid.
 - **Then:** R2.4 SSH foundations → R3 focused C2–C5 investigation → R4 C6–C8 evaluation → R5 authorized D lab. See [milestone plan index](docs/plans/MILESTONE-INDEX.md).
-- **Open:** personal R1 native Sigma and B detector workflow; personal cryptography practice where not yet demonstrated, key-file custody and delayed recall. Learner reports PC unavailable; AI demos are allowed, not personal execution. Hyper-V readiness is historical read-only evidence, not deployment approval. No pre-November 22 learning credited without re-establishment.
+- **Open:** personal R1 native Sigma and B detector workflow; personal cryptography practice where not yet demonstrated, key-file custody and delayed recall. Learner reports PC unavailable; AI demos permitted for conceptual progress, not personal execution. [Standing ownership policy](LEARNING-PREFERENCES.md#ai-first-experiments-and-personal-practical-ownership); [three consolidated personal labs](docs/plans/R2.3-CRYPTOGRAPHY-COMPLETION.md#consolidated-learner-owned-practice-owner-approved-december-12) queued for suitable restored access, not passed. Hyper-V readiness is historical read-only evidence, not deployment approval. No pre-November 22 learning credited without re-establishment.
 
 ## Where to read or record
 

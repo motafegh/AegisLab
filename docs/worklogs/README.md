@@ -81,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-12 17:07 +03:30 | [Practical learning ownership policy](2026-12-12-1707-practical-learning-ownership-policy.md) | completed (policy; labs queued) | Owner-approved AI-first and personal practice boundaries; three consolidated labs; no learner competence promotion |
 | 2026-12-09 16:23 +03:30 | [G.1 integrated cryptography workflow](2026-12-09-1623-integrated-cryptography-workflow.md) | completed AI demonstration (learner transfer open) | Authenticated exchange, signed events, replay/duplicate controls, key compromise; exact reproduction and outputs |
 | 2026-12-08 20:39 +03:30 | [Comprehensive review and forward secrecy answers](2026-12-08-2039-comprehensive-review-and-forward-secrecy-worked-answers.md) | completed (assistant recap; learner transfer open) | Reviewed post-return concepts; worked F.3 answers, G.1 teaching next |
 | 2026-12-07 20:30 +03:30 | [R2.3F.2 checkpoint and forward secrecy](2026-12-07-2030-forward-secrecy.md) | learner reasoning / AI demo | HKDF guided checkpoint; F.3 conditional forward secrecy taught and transfer pending |
