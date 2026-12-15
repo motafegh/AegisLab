@@ -81,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-15 17:34 +03:30 | [G.2 KEM and hybrid key establishment](2026-12-15-1734-kem-and-hybrid-key-establishment.md) | completed (AI demonstration; learner transfer open) | ML-KEM controls, signed offer, toy hybrid HKDF/AEAD; SSH next after transfer |
 | 2026-12-12 17:15 +03:30 | [Second review and G.1 worked answers](2026-12-12-1715-second-comprehensive-review-g1-worked-answers.md) | completed (assistant recap; learner transfer open) | Reviewed connected foundations and answered G.1 questions; G.2 teaching next |
 | 2026-12-12 17:07 +03:30 | [Practical learning ownership policy](2026-12-12-1707-practical-learning-ownership-policy.md) | completed (policy; labs queued) | Owner-approved AI-first and personal practice boundaries; three consolidated labs; no learner competence promotion |
 | 2026-12-09 16:23 +03:30 | [G.1 integrated cryptography workflow](2026-12-09-1623-integrated-cryptography-workflow.md) | completed AI demonstration (learner transfer open) | Authenticated exchange, signed events, replay/duplicate controls, key compromise; exact reproduction and outputs |
