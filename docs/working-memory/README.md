@@ -6,11 +6,11 @@ This layer is inspired by UpgradePilot's cycle memory, adapted to AegisLab's tea
 
 | Milestone | Record | Status |
 |---|---|---|
-| R2.3 — cryptography and trust foundations | [R2.3 working memory](R2.3-cryptography.md) | Active |
+| R2.3 — cryptography and trust foundations | [R2.3 working memory](R2.3-cryptography.md) | Conceptual handoff; recall and practical debt open |
 | R1 — Sigma native practice | [existing session record](../worklogs/2026-11-26-2023-native-sigma-practice.md) | AI-operated; personal gate open |
 | R2.1 — Linux/process foundations | [existing session record](../worklogs/2026-11-27-1627-linux-process-foundations.md) | Guided conceptual/AI practice; personal gates remain |
 | R2.2 — networking foundations | [existing session](../worklogs/2026-11-27-1751-network-foundations.md), [assessment](../worklogs/2026-11-27-2056-host-readiness-and-network-assessment.md) | Guided conceptual/AI practice; personal gates remain |
-| R2.4 — SSH foundations | Create at start | Planned |
+| R2.4 — SSH foundations | [R2.4 working memory](R2.4-ssh.md) | Active |
 
 Other earlier sessions remain indexed in worklogs; do not retroactively invent cycle evidence. Create a record when a milestone begins or genuinely resumes.
 
