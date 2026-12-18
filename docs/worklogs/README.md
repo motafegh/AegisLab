@@ -81,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-18 16:56 +03:30 | [SSH client capabilities and negotiation](2026-12-18-1656-ssh-client-capabilities-and-negotiation.md) | completed (AI read-only inspection; learner transfer open) | Transport vs user-auth correction; actual OpenSSH capability/config and documented KEM flow |
 | 2026-12-17 17:30 +03:30 | [G.2 assessment and SSH entry](2026-12-17-1730-g2-assessment-ssh-entry.md) | completed (guided assessment; recall open) | Correct conditional forward-secrecy reasoning; role/semantic-truth repairs; SSH orientation |
 | 2026-12-15 17:34 +03:30 | [G.2 KEM and hybrid key establishment](2026-12-15-1734-kem-and-hybrid-key-establishment.md) | completed (AI demonstration; learner transfer open) | ML-KEM controls, signed offer, toy hybrid HKDF/AEAD; SSH next after transfer |
 | 2026-12-12 17:15 +03:30 | [Second review and G.1 worked answers](2026-12-12-1715-second-comprehensive-review-g1-worked-answers.md) | completed (assistant recap; learner transfer open) | Reviewed connected foundations and answered G.1 questions; G.2 teaching next |
