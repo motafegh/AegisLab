@@ -81,6 +81,7 @@ Newest records appear first.
 
 | Started | Worklog | Status | Outcome |
 |---|---|---|---|
+| 2026-12-23 16:39 +03:30 | [Third comprehensive learning review](2026-12-23-1639-third-comprehensive-learning-review.md) | completed (assistant recap; learner recall open) | Full connected reference and worked A answers; mixed recall then SSH B |
 | 2026-12-18 16:56 +03:30 | [SSH client capabilities and negotiation](2026-12-18-1656-ssh-client-capabilities-and-negotiation.md) | completed (AI read-only inspection; learner transfer open) | Transport vs user-auth correction; actual OpenSSH capability/config and documented KEM flow |
 | 2026-12-17 17:30 +03:30 | [G.2 assessment and SSH entry](2026-12-17-1730-g2-assessment-ssh-entry.md) | completed (guided assessment; recall open) | Correct conditional forward-secrecy reasoning; role/semantic-truth repairs; SSH orientation |
 | 2026-12-15 17:34 +03:30 | [G.2 KEM and hybrid key establishment](2026-12-15-1734-kem-and-hybrid-key-establishment.md) | completed (AI demonstration; learner transfer open) | ML-KEM controls, signed offer, toy hybrid HKDF/AEAD; SSH next after transfer |
